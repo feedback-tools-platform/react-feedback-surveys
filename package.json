@@ -2,7 +2,7 @@
   "name": "react-feedback-surveys",
   "description": "CSAT, CES, and NPS survey widgets for React",
   "private": false,
-  "version": "2.1.0",
+  "version": "2.1.1",
   "license": "MIT",
   "repository": {
     "type": "git",

@@ -43,7 +43,7 @@ export const NPS10SurveyNumbers: React.FC<NPS10SurveyNumbersProps> = ({
         {SCORES.map((score) => (
           <button
             key={score}
-            aria-label={getScoreLabel(score)}
+            aria-label={`${getScoreLabel(score)}${score === SCORES[0] && minLabel ? getScoreLabelSuffix(minLabel) : ''}${score === SCORES[SCORES.length - 1] && maxLabel ? getScoreLabelSuffix(maxLabel) : ''}`}
             className={cn(styles.button, classNames?.point)}
             part="point"
             type="button"

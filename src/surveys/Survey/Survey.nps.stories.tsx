@@ -164,7 +164,7 @@ export const NumbersZeroInteractions: Story = {
     const canvas = within(canvasElement);
 
     // Click on score 0 — the detractor floor, and falsy, so the most regression-prone value
-    const scoreButton = canvas.getByRole('button', { name: 'Score 0' });
+    const scoreButton = canvas.getByRole('button', { name: /^Score 0/ });
     await userEvent.click(scoreButton);
 
     // Verify score callback was called with 0, not skipped as if no score were selected

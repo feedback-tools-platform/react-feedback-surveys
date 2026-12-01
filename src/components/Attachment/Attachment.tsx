@@ -33,7 +33,7 @@ export const Attachment: React.FC<AttachmentProps> = ({
     part="attachment"
   >
     <a
-      aria-label={openLabel}
+      aria-label={`${caption}${attachment.size !== undefined ? ` ${formatFileSize(attachment.size)}` : ''} - ${openLabel}`}
       className={styles.attachmentPreview}
       href={attachment.previewUrl}
       rel="noopener noreferrer"
@@ -50,7 +50,7 @@ export const Attachment: React.FC<AttachmentProps> = ({
           {caption}
         </span>
 
-        {(attachment.size !== undefined) && (
+        {' '}{(attachment.size !== undefined) && (
           <span className={styles.attachmentSize}>
             {formatFileSize(attachment.size)}
           </span>
